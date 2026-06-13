@@ -1,0 +1,14 @@
+﻿{
+  "name": "com.unlimited-fairytales.fonts",
+  "displayName": "3rd Party Fonts",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Free font assets for TextMesh Pro.",
+  "author": {
+    "name": "Unlimited Fairytales",
+    "url": "https://unlimited-fairytales.com/"
+  },
+  "dependencies": {
+  },
+  "samples": []
+}
